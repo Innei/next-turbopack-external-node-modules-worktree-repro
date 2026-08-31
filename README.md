@@ -7,7 +7,8 @@ The base checkout starts normally. The generated worktree fails before compilati
 with:
 
 ```text
-Symlink [project]/node_modules is invalid, it points out of the filesystem root
+Symlink node_modules could not be resolved: the symlink target leaves the filesystem root
+or its parent directory could not be resolved
 ```
 
 ## Reproduce
